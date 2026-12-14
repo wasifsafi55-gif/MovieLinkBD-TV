@@ -1,0 +1,12 @@
+{
+  "catalog_version": 1,
+  "items": [
+    {
+      "title": "Example authorized video — replace this entry",
+      "type": "movie",
+      "url": "https://example.invalid/authorized-video.mp4",
+      "poster": "",
+      "description": "Placeholder only; this URL is intentionally non-functional."
+    }
+  ]
+}
